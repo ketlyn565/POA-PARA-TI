@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubra rolês, cultura, eventos e lugares acessíveis em Porto Alegre.">
+  <title>POA PRA TI | Descubra Porto Alegre</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="topo">
+    <a class="logo" href="#inicio">POA <span>PRA TI.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+
+    <nav id="menu">
+      <a href="#inicio">Início</a>
+      <a href="#explorar" id="navExplorar">Explorar</a>
+      <a href="#explorar" id="navEventosAgora" class="nav-destaque">Eventos agora 🔥</a>
+      <a href="#mapa">Mapa</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- INÍCIO -->
+    <section class="hero" id="inicio">
+
+      <div class="hero-content">
+        <p class="eyebrow">PORTO ALEGRE • DO TEU JEITO</p>
+
+        <h1>Tem muita POA<br><em>pra descobrir.</em></h1>
+
+        <p class="hero-text">
+          Teu próximo rolê pode estar mais perto — e mais barato — do que tu imagina.
+        </p>
+
+        <div class="hero-acoes">
+          <a class="botao" href="#explorar" id="heroExplorar">
+            ENCONTRAR MEU ROLÊ <span>↗</span>
+          </a>
+          <a class="botao botao-secundario" href="#explorar" id="heroEventosAgora">
+            VER EVENTOS AGORA 🔥
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-sticker">
+        <span>feito pra</span>
+        <strong>curtir<br>POA!</strong>
+        <small>♡ sem gastar muito</small>
+      </div>
+
+      <div class="hero-bottom">
+        CULTURA · CAFÉS · EVENTOS AGORA · LUGARES
+      </div>
+
+    </section>
+
+
+    <!-- EXPLORAR -->
+    <section class="explorar secao" id="explorar">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ESCOLHE A TUA VIBE</p>
+          <h2>Qual vai ser <em>o rolê?</em></h2>
+        </div>
+
+        <p class="section-note">
+          Filtra, digita o que tu tá afim de fazer<br>
+          ou acha um evento rolando agora.
+        </p>
+      </div>
+
+
+      <!-- FILTROS -->
+      <div class="filtros">
+
+        <label class="campo busca">
+          <span>O que tu quer fazer? (ex: passear com os besties, café...)</span>
+          <input type="search" id="busca" placeholder="Ex.: passear, orla, show, dolce, graça...">
+        </label>
+
+        <label class="campo">
+          <span>Categoria</span>
+          <select id="categoria">
+            <option value="">Todas</option>
+            <option value="Eventos agora">Eventos agora 🔥</option>
+            <option value="Cultura">Cultura</option>
+            <option value="Café">Café</option>
+            <option value="Ao ar livre">Ao ar livre</option>
+            <option value="Passeio">Passeio</option>
+          </select>
+        </label>
+
+        <label class="campo">
+          <span>Região / destino</span>
+          <select id="regiao">
+            <option value="">Toda POA + Litoral</option>
+            <option value="Centro Histórico">Centro Histórico</option>
+            <option value="Cidade Baixa">Cidade Baixa</option>
+            <option value="Bom Fim">Bom Fim</option>
+            <option value="Moinhos de Vento">Moinhos de Vento</option>
+            <option value="Orla / Zona Sul">Orla / Zona Sul</option>
+            <option value="Litoral Norte (Atlântida)">Litoral Norte (Atlântida)</option>
+          </select>
+        </label>
+
+        <label class="campo">
+          <span>Preço máximo</span>
+          <select id="preco">
+            <option value="">Qualquer valor</option>
+            <option value="0">Gratuito</option>
+            <option value="20">Até R$ 20</option>
+            <option value="50">Até R$ 50</option>
+            <option value="400">Até R$ 400</option>
+          </select>
+        </label>
+
+        <button class="limpar" id="limpar">
+          Limpar filtros ↺
+        </button>
+
+      </div>
+
+
+      <!-- RESULTADOS -->
+      <div class="resultado-topo">
+        <p id="contador">Carregando rolês...</p>
+        <span>GUIA ATUALIZADO</span>
+      </div>
+
+
+      <!-- LISTA DE PASSEIOS E EVENTOS -->
+      <div class="cards" id="listaEventos">
+
+        <!-- EVENTO AGORA 1 -->
+        <article class="evento-card"
+          data-nome="Porto Alegre Encantada (Natal no Harmonia)"
+          data-categoria="Eventos agora"
+          data-regiao="Centro Histórico"
+          data-preco="0"
+          data-tags="natal parque harmonia dezembro 2026 luzes coral feira gratis besties amigos"
+          data-descricao="De 3 a 23 de dezembro de 2026: programação especial de Natal no Parque Harmonia com cenários temáticos, iluminação, apresentações, corais e feira de economia criativa. A Área Encantos de Natal tem entrada gratuita."
+          data-endereco="Parque Maurício Sirotsky Sobrinho (Harmonia) - Av. Loureiro da Silva, 255 - Centro Histórico, Porto Alegre - RS">
+
+          <div class="card-img img-evento">
+            <span class="tag tag-destaque">EVENTOS AGORA</span>
+            <span class="numero">01</span>
+          </div>
+
+          <div class="card-info">
+            <p class="local">03 A 23 DEZ • PARQUE HARMONIA</p>
+            <h3>Porto Alegre Encantada</h3>
+
+            <div class="card-footer">
+              <strong>Área gratuita*</strong>
+              <button class="detalhes">VER DETALHES ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- EVENTO AGORA 2 -->
+        <article class="evento-card"
+          data-nome="Réveillon Porto Alegre 2027"
+          data-categoria="Eventos agora"
+          data-regiao="Centro Histórico"
+          data-preco="0"
+          data-tags="ano novo virada reveillon 31 dezembro parque harmonia shows fogos gratis festa"
+          data-descricao="Dia 31 de dezembro de 2026, a partir das 19h: festa oficial da virada no Parque Harmonia com entrada gratuita, sete horas de shows musicais, atração nacional e queima de fogos."
+          data-endereco="Parque Maurício Sirotsky Sobrinho (Harmonia) - Av. Loureiro da Silva, 255 - Centro Histórico, Porto Alegre - RS">
+
+          <div class="card-img img-evento">
+            <span class="tag tag-destaque">EVENTOS AGORA</span>
+            <span class="numero">02</span>
+          </div>
+
+          <div class="card-info">
+            <p class="local">31 DEZ • PARQUE HARMONIA</p>
+            <h3>Réveillon Porto Alegre 2027</h3>
+
+            <div class="card-footer">
+              <strong>Gratuito</strong>
+              <button class="detalhes">VER DETALHES ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- EVENTO AGORA 3 -->
+        <article class="evento-card"
+          data-nome="Planeta Atlântida 2027"
+          data-categoria="Eventos agora"
+          data-regiao="Litoral Norte (Atlântida)"
+          data-preco="365"
+          data-tags="festival show musica verao praia xangri-la saba anitta luan santana janeiro 2027 rolê"
+          data-descricao="Dias 29 e 30 de janeiro de 2027 na SABA, em Atlântida (Xangri-Lá). O maior festival de música do Sul reúne 27 atrações (como Anitta, Luan Santana, Pedro Sampaio e Thiaguinho). Ingressos a partir de R$ 365 (meia e solidário disponíveis)."
+          data-endereco="SABA - Av. Interbalneários, 413 - Atlântida, Xangri-Lá - RS">
+
+          <div class="card-img img-festival">
+            <span class="tag tag-destaque">EVENTOS AGORA</span>
+            <span class="numero">03</span>
+          </div>
+
+          <div class="card-info">
+            <p class="local">29 E 30 JAN • ATLÂNTIDA / RS</p>
+            <h3>Planeta Atlântida 2027</h3>
+
+            <div class="card-footer">
+              <strong>A partir de R$ 365*</strong>
+              <button class="detalhes">VER DETALHES ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- EVENTO AGORA 4 -->
+        <article class="evento-card"
+          data-nome="Descida da Borges (Pré-Carnaval)"
+          data-categoria="Eventos agora"
+          data-regiao="Centro Histórico"
+          data-preco="0"
+          data-tags="carnaval samba bloco borges de medeiros janeiro 2027 rua festa gratis amigos"
+          data-descricao="Nos dias 8, 15 e 22 de janeiro de 2027: tradicional esquenta do Carnaval de Porto Alegre com escolas de samba e blocos tomando conta da Av. Borges de Medeiros no Centro."
+          data-endereco="Av. Borges de Medeiros - Centro Histórico, Porto Alegre - RS">
+
+          <div class="card-img img-evento">
+            <span class="tag tag-destaque">EVENTOS AGORA</span>
+            <span class="numero">04</span>
+          </div>
+
+          <div class="card-info">
+            <p class="local">8, 15 E 22 JAN • CENTRO</p>
+            <h3>Descida da Borges (Pré-Carnaval)</h3>
+
+            <div class="card-footer">
+              <strong>Gratuito</strong>
+              <button class="detalhes">VER DETALHES ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- LUGAR 5 -->
+        <article class="evento-card"
+          data-nome="Casa de Cultura Mario Quintana"
+          data-categoria="Cultura"
+          data-regiao="Centro Histórico"
+          data-preco="0"
+          data-tags="ccmq museu exposicao terraço jardim lutzenberger arte cinema passear besties"
+          data-descricao="Um espaço cultural instalado no antigo Hotel Majestic, com exposições gratuitas, terraço com vista para o Guaíba, jardim e salas de cinema."
+          data-endereco="Rua dos Andradas, 736 - Centro Histórico, Porto Alegre - RS">
+
+          <div class="card-img img-cultura">
+            <span class="tag">CULTURA</span>
+            <span class="numero">05</span>
+          </div>
+
+          <div class="card-info">
+            <p class="local">CENTRO HISTÓRICO</p>
+            <h3>Casa de Cultura Mario Quintana</h3>
+
+            <div class="card-footer">
+              <strong>Gratuito*</strong>
+              <button class="detalhes">VER DETALHES ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- LUGAR 6 -->
+        <article class="evento-card"
+          data-nome="Pôr do Sol na Orla do Guaíba"
+          data-categoria="Ao ar livre"
+          data-regiao="Orla / Zona Sul"
+          data-preco="0"
+          data-tags="usina do gasometro skate pista chimarrao por do sol rio passear amigos besties"
+          data-descricao="Clássico absoluto de POA: assistir ao pôr do sol nas arquibancadas da Orla Moacyr Scliar, andar de skate na maior pista da América Latina ou tomar um mate com a galera."
+          data-endereco="Av. Presidente João Goulart, 551 - Centro Histórico / Orla, Porto Alegre - RS">
+
+          <div class="card-img img-parque">
+            <span class="tag">AO AR LIVRE</span>
+            <span class="numero">06</span>
+          </div>
+
+          <div class="card-info">
+            <p class="local">ORLA DO GUAÍBA</p>
+            <h3>Pôr do Sol na Orla do Guaíba</h3>
+
+            <div class="card-footer">
+              <strong>Gratuito</strong>
+              <button class="detalhes">VER DETALHES ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- LUGAR 7 -->
+        <article class="evento-card"
+          data-nome="Fundação Iberê Camargo"
+          data-categoria="Cultura"
+          data-regiao="Orla / Zona Sul"
+          data-preco="0"
+          data-tags="museu arquitetura arte moderna exposicao gratis foto"
+          data-descricao="Prédio icônico à beira do Guaíba com exposições de arte contemporânea e vista incrível. Possui dias e horários com entrada totalmente gratuita."
+          data-endereco="Av. Padre Cacique, 2000 - Cristal, Porto Alegre - RS">
+
+          <div class="card-img img-cultura">
+            <span class="tag">CULTURA</span>
+            <span class="numero">07</span>
+          </div>
+
+          <div class="card-info">
+            <p class="local">ZONA SUL / ORLA</p>
+            <h3>Fundação Iberê Camargo</h3>
+
+            <div class="card-footer">
+              <strong>Gratuito*</strong>
+              <button class="detalhes">VER DETALHES ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- LUGAR 8 -->
+        <article class="evento-card"
+          data-nome="Parque Farroupilha (Redenção) & Brique"
+          data-categoria="Ao ar livre"
+          data-regiao="Bom Fim"
+          data-preco="0"
+          data-tags="redencao brique domingo artesanato brecho piquenique verde passear amigos"
+          data-descricao="O parque mais querido dos jovens em POA. Ideal para piquenique no gramado, andar de pedalinho ou garimpar no Brique da Redenção aos domingos."
+          data-endereco="Av. João Pessoa, s/n - Farroupilha, Porto Alegre - RS">
+
+          <div class="card-img img-verde">
+            <span class="tag">AO AR LIVRE</span>
+            <span class="numero">08</span>
+          </div>
+
+          <div class="card-info">
+            <p class="local">BOM FIM</p>
+            <h3>Parque Farroupilha (Redenção)</h3>
+
+            <div class="card-footer">
+              <strong>Gratuito</strong>
+              <button class="detalhes">VER DETALHES ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- LUGAR 9 -->
+        <article class="evento-card"
+          data-nome="Cafeterias do Bom Fim"
+          data-categoria="Café"
+          data-regiao="Bom Fim"
+          data-preco="25"
+          data-tags="cafe doce bolo estudar ler encontro comer besties"
+          data-descricao="A Rua Fernandes Vieira e arredores concentram várias cafeterias charmosas e acessíveis para tomar um café passado, comer um doce e colocar o papo em dia."
+          data-endereco="Rua Fernandes Vieira - Bom Fim, Porto Alegre - RS">
+
+          <div class="card-img img-cafe">
+            <span class="tag">CAFÉ</span>
+            <span class="numero">09</span>
+          </div>
+
+          <div class="card-info">
+            <p class="local">BOM FIM</p>
+            <h3>Cafeterias do Bom Fim</h3>
+
+            <div class="card-footer">
+              <strong>Média de R$ 25*</strong>
+              <button class="detalhes">VER DETALHES ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- LUGAR 10 -->
+        <article class="evento-card"
+          data-nome="Cinemateca Capitólio"
+          data-categoria="Cultura"
+          data-regiao="Centro Histórico"
+          data-preco="20"
+          data-tags="cinema filme culto sessao barata ingresso"
+          data-descricao="Cinema histórico de rua com programação alternativa, mostras especiais, clássicos e ingressos bem mais baratos que os cinemas de shopping."
+          data-endereco="Rua Demétrio Ribeiro, 1085 - Centro Histórico, Porto Alegre - RS">
+
+          <div class="card-img img-cinema">
+            <span class="tag">CULTURA</span>
+            <span class="numero">10</span>
+          </div>
+
+          <div class="card-info">
+            <p class="local">CENTRO HISTÓRICO</p>
+            <h3>Cinemateca Capitólio</h3>
+
+            <div class="card-footer">
+              <strong>Até R$ 20*</strong>
+              <button class="detalhes">VER DETALHES ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- LUGAR 11 -->
+        <article class="evento-card"
+          data-nome="Parque Moinhos de Vento (Parcão)"
+          data-categoria="Ao ar livre"
+          data-regiao="Moinhos de Vento"
+          data-preco="0"
+          data-tags="parcao moinho lago tartarugas esporte caminhada passear"
+          data-descricao="Ótimo para fazer caminhada, praticar esportes ao ar livre, relaxar perto do lago das tartarugas e curtir a vibe do bairro Moinhos de Vento."
+          data-endereco="Rua Comendador Caminha, s/n - Moinhos de Vento, Porto Alegre - RS">
+
+          <div class="card-img img-parque">
+            <span class="tag">AO AR LIVRE</span>
+            <span class="numero">11</span>
+          </div>
+
+          <div class="card-info">
+            <p class="local">MOINHOS DE VENTO</p>
+            <h3>Parque Moinhos de Vento (Parcão)</h3>
+
+            <div class="card-footer">
+              <strong>Gratuito</strong>
+              <button class="detalhes">VER DETALHES ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- LUGAR 12 -->
+        <article class="evento-card"
+          data-nome="Rolê pela Cidade Baixa & Lima e Silva"
+          data-categoria="Passeio"
+          data-regiao="Cidade Baixa"
+          data-preco="0"
+          data-tags="cb noite bares livraria sebo rua passear amigos"
+          data-descricao="O bairro mais boêmio e jovem de POA. Caminhe pela Rua General Lima e Silva, explore sebos de livros durante o dia ou curta o movimento nas praças à noite."
+          data-endereco="Rua General Lima e Silva - Cidade Baixa, Porto Alegre - RS">
+
+          <div class="card-img img-rua">
+            <span class="tag">PASSEIO</span>
+            <span class="numero">12</span>
+          </div>
+
+          <div class="card-info">
+            <p class="local">CIDADE BAIXA</p>
+            <h3>Rolê pela Cidade Baixa</h3>
+
+            <div class="card-footer">
+              <strong>Gratuito para passear</strong>
+              <button class="detalhes">VER DETALHES ↗</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="sem-resultados" id="semResultados" hidden>
+        Nenhum rolê encontrado com esses filtros. Tenta buscar outra palavra! ♡
+      </p>
+
+      <p class="aviso">
+        *Valores e datas são referências para o projeto. Confirme horários, disponibilidade de ingressos e programação nos canais oficiais antes de sair.
+      </p>
+
+    </section>
+
+    <!-- MAPA -->
+    <section class="mapa secao" id="mapa">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">TUDO MAIS PERTO</p>
+          <h2>POA no <em>mapa.</em></h2>
+        </div>
+
+        <p class="section-note">
+          Descobre onde ficam os<br>
+          lugares e planeja teu caminho.
+        </p>
+      </div>
+
+      <div class="mapa-box">
+        <iframe
+          title="Mapa de Porto Alegre"
+          src="https://www.google.com/maps?q=Porto+Alegre,+RS,+Brasil&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+
+        <div class="mapa-legenda">
+          <span class="mapa-ponto">●</span>
+          <div>
+            <strong>Porto Alegre, RS</strong>
+            <p>Abre o mapa e explora a cidade.</p>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Porto+Alegre+RS"
+             target="_blank" rel="noopener">
+            ABRIR NO GOOGLE MAPS ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="sobre secao" id="sobre">
+      <p class="eyebrow">A CIDADE É TUA TAMBÉM</p>
+      <h2>
+        Mais rolê.<br>
+        <em>Menos complicação.</em>
+      </h2>
+      <p>
+        O POA PRA TI reúne ideias de passeios, cultura e eventos reais para ajudar jovens a descobrir Porto Alegre e arredores sem precisar gastar muito.
+      </p>
+      <a href="#explorar" class="botao botao-claro">
+        BORA EXPLORAR ↗
+      </a>
+    </section>
+
+  </main>
+
+  <!-- JANELA DE DETALHES (MODAL) -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-conteudo" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+      <button class="fechar" id="fecharModal" aria-label="Fechar">×</button>
+
+      <p class="eyebrow">BORA CONHECER?</p>
+      <h2 id="modalTitulo"></h2>
+      <p id="modalDescricao"></p>
+
+      <div class="modal-dados">
+        <span id="modalCategoria"></span>
+        <span id="modalRegiao"></span>
+        <strong id="modalPreco"></strong>
+      </div>
+
+      <p class="endereco" id="modalEndereco"></p>
+
+      <a class="botao" id="rota" href="#" target="_blank" rel="noopener">
+        VER NO MAPA ↗
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    <a class="logo" href="#inicio">POA <span>PRA TI.</span></a>
+    <p>Um guia feito para descobrir a cidade ♡</p>
+    <small>Projeto escolar • Porto Alegre, RS</small>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
